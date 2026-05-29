@@ -1,0 +1,117 @@
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin: 20px;
+    background-color: #f5fff0;
+}
+
+/* HEADER */
+header{
+    background-color: #dff5d8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* NAV */
+nav{
+    background-color: #81c784;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+/* MAIN */
+main{
+    background-color: #ffffff;
+    font-size: 18px;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer{
+    background-color: #c8e6c9;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* LI */
+li{
+    display: inline-block;
+    width: 150px;
+    text-align: center;
+}
+
+/* H1 */
+h1{
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1b5e20;
+}
+
+/* P */
+p{
+    line-height: 1.8;
+}
+
+/* H2 */
+h2{
+    color: #2e7d32;
+}
+
+/* H3 */
+h3{
+    color: #388e3c;
+}
+
+/* MENU */
+nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+/* INTRO */
+.gioithieu{
+    text-align: center;
+}
+
+/* PRODUCT */
+.sanpham{
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+img{
+    width: 300px;
+    display: block;
+    margin: 10px auto;
+    border-radius: 12px;
+}
+
+/* PRICE */
+.gia{
+    color: #d32f2f;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
